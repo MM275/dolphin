@@ -49,7 +49,7 @@ void ExpansionInterfaceManager::AddMemoryCard(Slot slot)
         PanicAlertFmtT(
             "The movie indicates that a memory card should be inserted into {0:n}, but one is not "
             "currently inserted (instead, {1} is inserted).  For the movie to sync properly, "
-            "please change the selected device to Memory Card or GCI Folder.",
+            "please change the selected device to Memory Card (raw file or GCI folder).",
             slot, Common::GetStringT(fmt::format("{:n}", memorycard_device).c_str()));
       }
     }
