@@ -491,7 +491,7 @@ bool GameCubePane::SetMemcard(ExpansionInterface::Slot slot, const QString& file
       {
         ModalMessageBox::critical(
             this, tr("Error"),
-            tr("The file\n%1\nis either corrupted or not a GameCube memory card file.\n%2")
+            tr("The file\n%1\nis either corrupted or not a GameCube memory card raw file.\n%2")
                 .arg(QString::fromStdString(path))
                 .arg(GCMemcardManager::GetErrorMessagesForErrorCode(error_code)));
         return false;
