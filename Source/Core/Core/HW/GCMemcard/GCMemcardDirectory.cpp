@@ -671,7 +671,7 @@ void GCMemcardDirectory::FlushToFile()
 
           if (gci.IsGood())
           {
-            Core::DisplayMessage("Wrote save contents to GCI Folder", 4000);
+            Core::DisplayMessage("Wrote save contents to Memory card (folder)", 4000);
           }
           else
           {
