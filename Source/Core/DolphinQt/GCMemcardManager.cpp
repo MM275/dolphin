@@ -94,7 +94,7 @@ GCMemcardManager::GCMemcardManager(QWidget* parent) : QDialog(parent)
   // Make the dimensions more reasonable on startup
   resize(650, 500);
 
-  setWindowTitle(tr("GameCube Memory Card Manager"));
+  setWindowTitle(tr("GameCube Memory Card (Raw file) Manager"));
 }
 
 GCMemcardManager::~GCMemcardManager() = default;
