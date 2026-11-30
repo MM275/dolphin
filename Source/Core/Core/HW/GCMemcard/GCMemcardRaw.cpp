@@ -72,7 +72,7 @@ MemoryCard::MemoryCard(std::string filename, ExpansionInterface::Slot card_slot,
     // Fills in the remaining blocks
     memset(&m_memcard_data[MC_HDR_SIZE], 0xFF, m_memory_card_size - MC_HDR_SIZE);
 
-    INFO_LOG_FMT(EXPANSIONINTERFACE, "No memory card found. A new one was created instead.");
+    INFO_LOG_FMT(EXPANSIONINTERFACE, "No memory card (raw file) found. A new one was created instead.");
   }
 
   // Class members (including inherited ones) have now been initialized, so
@@ -138,7 +138,7 @@ void MemoryCard::FlushThread()
           "Could not write memory card file {0}.\n\n"
           "Are you running Dolphin from a CD/DVD, or is the save file maybe write protected?\n\n"
           "Are you receiving this after moving the emulator directory?\nIf so, then you may "
-          "need to re-specify your memory card location in the options.",
+          "need to re-specify your memory card (Raw file) location in the options.",
           m_filename);
 
       // Exit the flushing thread - further flushes will be ignored unless
