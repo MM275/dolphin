@@ -91,7 +91,7 @@ struct fmt::formatter<ExpansionInterface::EXIDeviceType>
 {
   static constexpr array_type names = {
       _trans("Dummy"),
-      _trans("Memory Card"),
+      _trans("Memory Card (Raw)"),
       _trans("Mask ROM"),
       // i18n: A mysterious debugging/diagnostics peripheral for the GameCube.
       _trans("AD16"),
@@ -99,7 +99,7 @@ struct fmt::formatter<ExpansionInterface::EXIDeviceType>
       _trans("Broadband Adapter (TAP)"),
       _trans("Triforce Baseboard"),
       _trans("USB Gecko"),
-      _trans("GCI Folder"),
+      _trans("Memory Card (GCI Folder)"),
       _trans("Advance Game Port"),
       _trans("Broadband Adapter (XLink Kai)"),
       _trans("Broadband Adapter (tapserver)"),
