@@ -725,8 +725,8 @@ It can efficiently compress both junk data and encrypted Wii data.
     <!-- Device selection -->
     <string name="device_nothing">Nothing</string>
     <string name="device_dummy">Dummy</string>
-    <string name="device_memory_card">Memory Card</string>
-    <string name="device_gci_folder">GCI Folder</string>
+    <string name="device_memory_card">Memory Card (Raw file)</string>
+    <string name="device_gci_folder">Memory Card (GCI Folder)</string>
 
     <!-- Slot SP1 Device selection -->
     <string name="broadband_adapter_xlink">Broadband Adapter (XLink Kai)</string>
