@@ -322,7 +322,8 @@ void MenuBar::AddToolsMenu()
   m_dev_ipl = gc_ipl->addAction(tr("&Triforce"), this,
                                 [this] { emit BootGameCubeIPL(DiscIO::Region::Unknown); });
 
-  tools_menu->addAction(tr("&Memory Card Manager"), this, [this] { emit ShowMemcardManager(); });
+  // TODO: choose a shorter name
+  tools_menu->addAction(tr("&Memory Card Raw file Manager"), this, [this] { emit ShowMemcardManager(); });
 
   tools_menu->addSeparator();
 
