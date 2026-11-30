@@ -58,7 +58,7 @@ GCMemcardCreateNewDialog::GCMemcardCreateNewDialog(QWidget* parent) : QDialog(pa
       accept();
   });
 
-  setWindowTitle(tr("Create New Memory Card"));
+  setWindowTitle(tr("Create New Memory Card (Raw file)"));
 }
 
 GCMemcardCreateNewDialog::~GCMemcardCreateNewDialog() = default;
@@ -69,7 +69,7 @@ bool GCMemcardCreateNewDialog::CreateCard()
   const bool is_shift_jis = m_radio_shiftjis->isChecked();
 
   const QString path = DolphinFileDialog::getSaveFileName(
-      this, tr("Create New Memory Card"), QString::fromStdString(File::GetUserPath(D_GCUSER_IDX)),
+      this, tr("Create New Memory Card (Raw file)"), QString::fromStdString(File::GetUserPath(D_GCUSER_IDX)),
       tr("GameCube Memory Cards (*.raw *.gcp)") + QStringLiteral(";;") + tr("All Files (*)"));
 
   if (path.isEmpty())
